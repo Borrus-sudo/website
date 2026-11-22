@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "84c7f1feef9f61b9",
+            "id": "f60ac80243a14fcb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-10-07.md",
+                "file": "2026-11-22.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,16 +28,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-10-07"
+              "title": "2026-11-22"
             }
           },
           {
-            "id": "f80d754911187b4f",
+            "id": "ddd0fcf4874e48ca",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-11-11.md",
+                "file": "The culture we deserve.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,35 +52,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-11-11"
-            }
-          },
-          {
-            "id": "e6705b75b25f1f13",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lego Model - Mental Model for designing mediums.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Lego Model - Mental Model for designing mediums"
+              "title": "The culture we deserve"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -177,7 +152,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Lego Model - Mental Model for designing mediums.md",
+                "file": "2026-11-22.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -247,21 +222,24 @@
       "bases:Create new base": false
     }
   },
-  "active": "e6705b75b25f1f13",
+  "active": "f60ac80243a14fcb",
   "lastOpenFiles": [
     "Musings on Thought, Intelligence and Learning.md",
-    "Lego Model - Mental Model for designing mediums.md",
     "The culture we deserve.md",
+    "2026-11-22.md",
+    "2026-10-07.md",
+    "Pattern language for Out-of-the-box thinking.md",
+    "2026-11-19.md",
+    "2026-11-11.md",
+    "2026-11-15.md",
+    "Lego Model - Mental Model for designing mediums.md",
     "Abstraction Gradient - The Art of Zooming in and out.md",
     "Future OS.md",
-    "2026-11-11.md",
-    "2026-10-07.md",
     "2026-11-12.md",
     "2026-10-25.md",
     "2026-11-01.md",
     "2026-10-26.md",
     "Abstracting 'Abstracting'.md",
-    "Pattern language for Out-of-the-box thinking.md",
     "2026-11-08.md",
     "2026-08-02.md",
     "2026-10-19.md",
@@ -272,9 +250,6 @@
     "2026-11-02.md",
     "The Big OOPS - Anatomy of a 35 year old mistake.md",
     "2026-10-31.md",
-    "2026-10-30.md",
-    "How I take notes.md",
-    "2026-10-15.md",
     "noise_cv",
     "prep",
     "interview",
