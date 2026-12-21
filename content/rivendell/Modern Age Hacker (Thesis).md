@@ -1,0 +1,11 @@
+- https://paulgraham.com/hp.html this but with some additional things:
+	- Build cool ass software (yes, it has to look good too)!
+	- Incorporating habits from [[Musings on Thought, Intelligence and Learning]] 
+	- Just making sexy software. Focus on design + engineering. Also knows about good design! 
+		- Finding problems to solve in software is going to be an interesting challenge. (For me it is to be a toolsmith?)
+	- You spend 80-20 time split. 80 percent building things. You can come up with new techniques by needing them in your work. Design yearns for better engineering and better engineering pushes for even better design. Hence building and testing things in appropriate context is the best way to solve a problem!  "Necessity is the mother of invention" of sorts. 
+	- 20 percent of times reading things! Super important!
+	- Uses claude code to the fullest: How to use Claude Code. 
+	- Builds a community around him, a specific niche that can pay for him. Probably going to be a smaller audience! Community and problems are linked. 
+	- A good story-teller and a prolific problem finder!
+	- https://www.youtube.com/watch?v=zqswGa4erWc: some interesting things. 

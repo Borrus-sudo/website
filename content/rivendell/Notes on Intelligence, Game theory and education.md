@@ -14,7 +14,7 @@
 	- Try to qn whether you really understand something, qn it from multiple angles. E.g. the author had a friend who won't stop as soon as they found a proof. He would go deeper into it. Ask provocative qns to test knowledge.
     - Writing is a good exercise that can help.
 	- Try to truly understand something. true understanding of something will cause you be to proficient in it, such that you can feel it with your senses. Linked to Doing with Images makes Symbols work. e.g. in chess, good players have a feel of force lines of various pieces and they can understand when something is weak in the opponent's position!
-j	- Current Education practices are bad cause it does not allow one to do this given time pressure. Also there is less agency. Education must be more like games?
+	- Current Education practices are bad cause it does not allow one to do this given time pressure. Also there is less agency. Education must be more like games?
 	- The things we learn the best are self learnt. More reason to let education be like games. (But I see this is tough) Better alternatives are smarter interfaces with AI with tests that truly test write things. People often take shortcuts to optimize on the college scores. Also see: [How might we learn](https://andymatuschak.org/hmwl/)
 
 - Reading, Writing & Habits

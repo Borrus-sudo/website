@@ -41,8 +41,9 @@
 			- transclusions. 
 			- Support having pop-ups?? (this seems low-key tougher).
 			- code editor??
-			- https://idyll-lang.org/docs take a look at this.
+			- https://idyll-lang.org/docs take a look at this & lisp & smalltalk. They seemed to have this message passing and self-changing stuff built into them. 
 		- Spaced Repetition support
+			- Grabs all ==TODO== according or something and can recommend those accordingly. 
 		- Hyperlink maximalism support
 			- Semantic Index???
 			- Search index

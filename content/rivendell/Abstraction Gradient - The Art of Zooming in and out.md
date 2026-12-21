@@ -1,10 +1,11 @@
 - The what vs how. The macro vs micro way to think about stuff. 
+	- https://paulgraham.com/hp.html architects vs engineering. The what vs how. Software Engineers typically have to do both!
 - Declarative vs imperative
 - Unseeing
 - Form fits the context, Unfolding. Form vs Function. You need to find a form that fits your function. 
 - Judging technological progress and making progress
 - Moving Up and Down the levels of abstraction.
-- Separating the "what" from "how". Also linked to A/B qn. We have an issue in solution B to problem A. Chances are you must tell about the problem "A" too.
+- Separating the "what" from "how". Also linked to A/B qn. We have an issue in solution B to problem A. Chances are you must tell about the problem "A" too. Design vs Engineering too. Take a look at Daniel Jackson. 
 - Possibility space. 
 - Seeing abstractions as repetitions.
 - How do I inculcate the "breaking of rules" inside this? e.g when Nike's just paid the fines cause Jordan's shoes had too much red.
@@ -17,3 +18,5 @@
 - Using LLMs to be more ambitious stuff. 
 - Sol Lewitt vs Van Gogh and Jean-Pierre vs Alexander Grothendieck.
 - We are still better at at zooming out because of abductive reasoning and more real world agency? Can world models and robots change that?
+- Can we link computational thinking to this? Coming up with representation is basically about a design problem!
+- To solve a what, is to come up with a good representation that will guide your next step. 

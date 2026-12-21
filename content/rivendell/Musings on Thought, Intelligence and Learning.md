@@ -41,16 +41,18 @@ Mind in Motion by Barbara Tversky
 
 ### Habits are software traits 
 - Live in the future
-- Be curious, be interdisciplinary via autodidact. (T-shaped and U-shaped hybrids). Have interest in a wide variety of things. Esp in the LLM era. Use LLMs aggressively (How to use Claude Code). Be more ambitious. Being addicted to learning. See [[Knowledge Cycle]] on how to do it aptly. Be addicted to learning hard and wide variety of things. https://futureofcoding.github.io/futureofcoding.org/notes/alan-kay-lunch the learning tax. Reading books. Perspective is worth 80 IQ points. Serendepity of new perspectives.
+- Be curious, be interdisciplinary via autodidact. (T-shaped and U-shaped hybrids). Have interest in a wide variety of things. Be more ambitious. Being addicted to learning. See [[Knowledge Cycle]] on how to do it aptly. Be addicted to learning hard and wide variety of things. https://futureofcoding.github.io/futureofcoding.org/notes/alan-kay-lunch the learning tax. Reading books. Perspective is worth 80 IQ points. Serendipity of new perspectives. Use LLMs aggressively to supercharge learning. This helps you refine taste among other things. Taste is a guide to build what's worthwhile! Build durable knowledge about foundations from various fields.
+	- [[Notes on Intelligence, Game theory and education]]
 	- It is really to important to also spend some time doing explorative learning stuff too. Most of the times whilst doing exploratory stuff, you will come with breakthroughs. Peripheral thinking of sorts. 
-- Take a questions first approach. Use LLMs to get shit done. View everything as a problem to be solved. Link to [[2026-10-07#^2c8f2b]] Follow the questions you love. Invisible problems. Follow bit of learning with building something, even small so you can play with it! Inventing On Principles. How little do we understand the problems and What needs to be done! Questions give rise to more questions! WIAN
+- Take a problems first approach (outcome driven approach) Use LLMs to get shit done. View everything as a problem to be solved. Link to [[2026-10-07#^2c8f2b]] Follow the questions you love. Invisible problems. Follow bit of learning with building something, even small so you can play with it! Inventing On Principles. How little do we understand the problems and What needs to be done! Questions give rise to more questions! WIAN. To solve it you can draw from different disciplines. LLMs can help a bunch here! Drunk Sailor root n vs n, family of problems, inventing on principles, vision. 
 	- Paul McGreedy
 	- Guys like Blake Scholl and Zane Hensperger are really the pioneers in this. Also pioneers in self-efficacy.  
-- Be agentic & agile! Learn by doing things. Do experiments. [[Form fits the context]]. Alice Maz you can just do things. Actions produces information. See the world as an action space. [[Generative Mantra]] "Just do it"
+- Be agentic & agile! Learn by doing things. Do experiments. [[Form fits the context]]. Alice Maz you can just do things. Actions produces information. See the world as an action space. [[Generative Mantra]] "Just do it". That's how you design your life. 
 - Writing is thinking. 
 - Bayesian Thinking. Can I bet upon it?. Fooled by Randomness thoughts No Survivorship bias!
 - Learn to hyper-compartmentalize like elite racing drivers. Focus on the task at hand. Don't left the uncertainty of future distract you too much. Focus on what you can do and what you need to do at the moment.
 - Be a part of a small group! Like Benjamin Franklin was part of Junto Club, Tolkien and C.S Lewis were a part of The Inklings, Steve Jobs and Steve Wozniak were a part of a Small Group. In person teams https://futureofcoding.github.io/futureofcoding.org/notes/alan-kay-lunch. Optimize for social relations. 
 - Timed reviews: Weekly, monthly and 3 monthly to align yourself well with high level goals. 
-- Play and have fun!!! Be optimistic about the future! Have self efficacy, be optimistic and that no matter what you will come out on top!
+- Play and have fun!!! Be optimistic about the future! Have self efficacy that no matter what you will come out on top!
+	- Hear feel good music that fills you with optimism when you are feeling to pessimistic. 
   

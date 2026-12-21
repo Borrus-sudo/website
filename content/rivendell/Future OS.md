@@ -12,7 +12,7 @@
 - Chatbot first interfaces feels like going back to the dark-ages. It feels a terminal like interface whose GUI is yet to be invented. I think we still haven't cracked the GUI equivalent of UNIX too! Lots too ponder upon. 
 - Centralization is another issue today. We need the ability to commoditize the intelligence.
 - Maybe we need personal LLMs.
-- JIT software generation is a thing now. This new OS should easily allow for this. i
+- JIT software generation is a thing now. This new OS should easily allow for this.
 - Everybody wants to delegate tasks to agents. Especially grunt work that is well defined and requires a pain-killer like solution. You take the pain-killer and the pain is gone.  Software becoming headless in this aspect is pretty useful and the OS should have an easy way to support this. The protocol should support this. Death of [[Information Design by Bret Victor#^77a405|information software]]?
 - General vitamin-like software that sparks creativity, brings people socially closer or for entertainment like browsing Netflix for new trending shows, using Discord communities, Obsidian for writing, Photoshop for crafting are still very much going to be alive in the traditional software sense. Intelligence can be embedded in such apps easily.
 - Maybe something like Git would be integrated beforehand. 
@@ -21,5 +21,5 @@
 - https://gwern.net/guardian-angel personalized intelligence machine?
 - Should be built to support learning. 
 - https://www.youtube.com/watch?v=qs9d4ilMU-I awesome video. really cool. maybe we can learn from this
-- The future OS will have spatial fabric for tools to compose. Contextuality, memories for LLM integration. Everything will be with File Over App Philosophy. The spatial fabric can also be suited for big desktops. Micro-Macro principle is also really cool. 
+- The future OS will have spatial fabric for tools to compose. Contextuality, memories for LLM integration. Everything will be with File Over App Philosophy. The spatial fabric can also be suited for big desktops. Micro-Macro principle is also really cool. Take a look at this: https://youtu.be/z1oL5UJcno4?si=-fFxglIdr4p2CXNw
 - The system has to be open-ended, evolvable, emergent!

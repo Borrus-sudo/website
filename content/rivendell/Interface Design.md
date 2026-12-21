@@ -6,7 +6,8 @@ Good way to create tools is to identify invisible (and most probably individual)
 Also remember that these interfaces would always have users that only use 20% of what your medium can do and a competing app can take them away. [Sort of the appoint where being more concrete is useful]
 Using analytics can also lend you insights into latent demands for your applications!
 
-  -> Spatial Software (this could be applied in a wide range of ways in interfaces)
+  - Spatial Software (this could be applied in a wide range of ways in interfaces)
+	  - [[2026-11-11]]
 
  -> Ambient co-presence (pattern language principles for multiplayer software) (Spencer chang's work)
 
@@ -91,9 +92,9 @@ Using analytics can also lend you insights into latent demands for your applicat
 
   
 
--> Constructionist approach of FAFO. Similar to Vow of Silence. Using LLMs might help to implement this. 
+-> Constructionist approach of FAFO. Similar to Vow of Silence. Using LLMs might help to implement this. Learnability approach
 
-  
-  
-
-Direct manipulation
+- Direct manipulation and Instrumental Interaction 
+- Macro vs Micro perspective 
+- malleable programming
+- Grand Unified Theory of Interaction: a common substrate for agents, humans, other humans and other humans' agents to interact. 

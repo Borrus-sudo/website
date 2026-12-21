@@ -1,0 +1,34 @@
+- I see a unification in being a creator and indie-hacker.  ^39bf7e
+- Traditionally people made money being creators. Make a piece of content and earn money off it. 
+- Indie-hacker did that but for software. 
+- Algorithmic feeds and massive influx of content creators for creators and massive surplus of software for indie-hackers has been a nail in the coffin for both. 
+- Now on their own, none of them are stable (Ranveer Allahabadia and Pieter Levels). We have become way more productive. Hence we must become inter-disciplinary and do more things. The way to unify the above two in a outcome driven fashion. Similar to inventing on principle. 
+	- Build a community around a shared identity.
+		- Community vs audience: Audience is one way. Community is two way. YT "For you" feed and the sheer supply of the number of creators makes creators very easy to do things. 
+	- Build a product for that community
+		- This can be about anything. Not only limiting to software. IRL stuff is really taking off in this. 
+	- E.g. Superlogical. 
+- Software moats: ==TODO: write about this== TL;DR: People. They are super important! ^9adadf
+	- Looking at the trycluely shot where the founder said that now roughly anything can be vibe-coded. Even notion can be vibe-coded in one evening. So what are the moats now? trycluely's page is pretty iconic imo. sitcom as an advertisment! But that might not work cause I don't see a community of people that might be chasing whilst building what they are building. General purpose content won't help for sales also isn't a profitable business for influencers too. 
+	- I think for a software business, these seem interesting to me: 
+		- Attention: Attention is becoming a valuable entity now. It's supply is pretty fixed (hell, decreasing prolly) and yet the demanding is growing up and up. This has resulted in a creator economy which primary works on attention as a currency. https://darkblueheaven.com/smallaudience/. There are no new celebrities. Influencers are growing in numbers. We are gonna have even smaller audiences now. Internet is the best place to find audience. (Tokyo as an example and niching). Even Ranveer says being a content creator is not a job, Build a community around a niche and build a business to harness it. So general purpose audience might not be enough?   
+			- Audience/Community (probably a smaller one): So that you can harness it. What kind of audience you build will also be important and niching out might be one method to build an audience. This includes brand building, trust building, network effects etc etc. Minecraft, obsidian, PC Part pickers, so many cool examples. Sometimes you might want to appeal to a niche community and not build one!
+				- "Building block" software might play a role here too. 
+				- Making things that are click-baity. Spotify wrapped for e.g
+				- Also take a look at Grand Unified Theory of Interaction.  
+				- This works really well for B2C software I think. 
+		- Dataset: unique propieratory dataset. 
+		- IRL stuff: The world of atoms. Something related to IRL
+		-  Regulatory requirements: government, finance etc. 
+		- Capital to build stuff
+		- Habits: once you harness attention you want it to transform it to a habit. Once you capture habits, there will be interesting second order effects like having guaranteed attention, data generating machine, increased network effects. You can sell compute, storage which paired with habits will make it difficult for people to migrate easily. 
+		- Great product. Your design needs to be the absolute best and also sexy looking
+	- Try building a SaaS that sells an outcome rather than a tool. Interest mental model? take a look at people for this
+	- **Problems and communities are deeply linked**. You also have to be a **great problem finder** to build them! 
+	- Be deeply involved in a community or form one with a specific niche. Build something cool for them and try to sell them. A community is just people with a certain invariant in interest. Sometimes you appease existing or build news ones around your product by appeasing some invariance in common. 
+		- E.g how open-code did it. 
+		- E.g how tailscale could have done it. A private LAN!
+		- E.g how obsidian and karakeep. 
+		- E.g nomad community!
+	- BUILD THINGS PEOPLE LOVE!
+	

@@ -11,4 +11,4 @@
 	- There was a tension on using past to predict the future which can be summarized with "the past always seemed obvious and yet the future feels brim with possibilities". 
 		- Hence I posit the best way to study history is not in reverse from present to past, but actually by working forwards from past to present.
 	- Hamming thus uses examples from the past as a guide to help develop future visions not caring whether past repeats itself in the future or not by concluding it to be one of the scarce resource to help mold future visions.  
-	- The author also makes the point that the future is more likely to be constrained by humans rather than technology. 
+	- The author also makes the point that the future is more likely to be constrained by humans rather than technology.  ^64a2c7
