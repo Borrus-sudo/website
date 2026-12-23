@@ -8,39 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e1720052930be7bb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Interface Design.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Interface Design"
-            }
-          },
-          {
             "id": "c98c80323de19524",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-11-28.md",
+                "file": "2026-12-22.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -52,10 +30,37 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-11-28"
+              "title": "2026-12-22"
+            }
+          },
+          {
+            "id": "ceb9ef1540c3442b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Future OS.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Future OS"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -152,7 +157,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Interface Design.md",
+                "file": "Future OS.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -222,8 +227,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "e1720052930be7bb",
+  "active": "ceb9ef1540c3442b",
   "lastOpenFiles": [
+    "Future OS.md",
+    "2026-12-22.md",
+    "Interface Design.md",
+    "2026-12-20.md",
     "2026-11-28.md",
     "2026-12-06.md",
     "mycelium - wood wide web.md",
@@ -231,7 +240,6 @@
     "Notes on Intelligence, Game theory and education.md",
     "Etsy Economy.md",
     "Indie-Hacker.md",
-    "Interface Design.md",
     "Symbolic Intelligence.md",
     "Abstraction Gradient - The Art of Zooming in and out.md",
     "2026-11-11.md",
@@ -246,10 +254,6 @@
     "2026-10-30.md",
     "2026-10-26.md",
     "2026-10-27.md",
-    "2026-10-10.md",
-    "2026-10-07.md",
-    "Future OS.md",
-    "2026-11-22.md",
     "Untitled",
     "noise_cv",
     "prep",
